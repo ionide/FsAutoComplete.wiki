@@ -1,0 +1,7 @@
+- Who we are?
+- High level overview (FSAC suave vs command line)
+- Supported sdks
+  - .NET Sdk (`dotnet/sdk`)
+    - Supported scenario
+  - Old sdk
+    - Supported scenario
